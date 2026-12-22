@@ -81,6 +81,8 @@ export default defineConfig({
     assetsDir: '',
   },
   resolve: {
+    // VR エミュレーター（@iwer/devui）が別の版の React を持ち込み、「VR に入る」で落ちるのを防ぐ
+    dedupe: ['react', 'react-dom', 'three'],
     alias: {
       '~': path.resolve(__dirname, './src'),
     },

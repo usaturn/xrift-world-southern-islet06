@@ -65,7 +65,7 @@ import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js'
 xrift-world-template/
 ├── public/              # アセットファイル（直接配置、サブディレクトリ不要）
 ├── src/
-│   ├── components/      # 3Dコンポーネント
+│   ├── world/           # 島の各要素（README の「仕組み」）
 │   ├── World.tsx        # メインワールドコンポーネント
 │   ├── dev.tsx          # 開発用エントリーポイント
 │   ├── index.tsx        # 本番用エクスポート
@@ -100,7 +100,7 @@ xrift logout       # ログアウト
 
 このテンプレートは最小構成のため、実装例は以下のみです。その他のコンポーネント（VideoPlayer、Interactable等）の使い方は [XRift ドキュメント](https://docs.xrift.net) を参照してください。
 
-- **Skybox**: `src/components/Skybox/index.tsx`
+- **島の各要素**: `src/world/`（README の「仕組み」）
 - **メインワールド**: `src/World.tsx`
 
 ## agent-workspace での開発
