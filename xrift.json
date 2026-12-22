@@ -1,8 +1,8 @@
 {
   "world": {
     "distDir": "./dist",
-    "title": "サンプルワールド",
-    "description": "React Three FiberとRapierで作られたサンプルワールドです",
+    "title": "南の小島",
+    "description": "真っ白な雲が流れる青空の下、波が寄せては返す南の小さな島。濡れた砂は黒く色を変え、ヤシの葉が風に揺れ、蟹が浜を歩きます。",
     "thumbnailPath": "thumbnail.png",
     "buildCommand": "npm run build",
     "ignore": [
@@ -26,11 +26,11 @@
     ],
     "physics": {
       "gravity": 9.81,
-      "allowInfiniteJump": true
+      "allowInfiniteJump": false
     },
     "camera": {
-      "near": 0.1,
-      "far": 1000
+      "near": 0.05,
+      "far": 3000
     }
   }
 }

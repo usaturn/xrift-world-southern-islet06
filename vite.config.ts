@@ -79,8 +79,13 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: false,
     assetsDir: '',
+    // index.html を入口にすると、開発ページだけが使う VR エミュレーターが dist に混ざり、
+    // xrift check で弾かれる。本番は remoteEntry.js だけを使うので、ワールド本体を入口にする
+    rollupOptions: { input: path.resolve(__dirname, 'src/index.tsx') },
   },
   resolve: {
+    // VR エミュレーター（@iwer/devui）が別の版の React を持ち込み、「VR に入る」で落ちるのを防ぐ
+    dedupe: ['react', 'react-dom', 'three'],
     alias: {
       '~': path.resolve(__dirname, './src'),
     },
