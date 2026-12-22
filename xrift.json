@@ -1,7 +1,7 @@
 {
   "world": {
     "distDir": "./dist",
-    "title": "南の小島",
+    "title": "AI Slop 南の小島 Opus5.6",
     "description": "真っ白な雲が流れる青空の下、波が寄せては返す南の小さな島。濡れた砂は黒く色を変え、ヤシの葉が風に揺れ、蟹が浜を歩きます。",
     "thumbnailPath": "thumbnail.png",
     "buildCommand": "npm run build",
