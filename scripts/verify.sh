@@ -10,6 +10,11 @@ npm run typecheck
 node --test scripts/check-report.test.mjs
 rm -rf -- dist
 npm run build
+# ワールドへの参照が置換されていない remoteEntry.js は、XRift で読み込めない（xrift check は検出しない）
+if grep -qF '${__federation_expose_' dist/remoteEntry.js; then
+  echo 'dist/remoteEntry.js: ワールドへの参照が置換されていません（vite.config.ts の build を確認）' >&2
+  exit 1
+fi
 
 report="$(mktemp)"
 trap 'rm -f -- "$report"' EXIT

@@ -9,7 +9,7 @@
 - **目的**: AI モデルの評価
 - **プロンプト**: [制作時の指示全文](#制作時のプロンプト)
 - **作業内容**: 島 01〜05 の実装を調べて計画を立て、汀線からの距離を共通の座標にして、波・遡上・濡れて黒くなる砂・波音・蟹の動きを同じ時計で連動させた。ヤシ・草木・蟹・海鳥・貝・瓶はコードで生成し、空・砂・岩・流木などは Poly Haven の CC0 素材を軽量化して使った。ヘッドレスブラウザーの画像を見ながら光量・波・砂・小物を調整し、PC の歩行とタッチ端末の表示を確認した。開発ページで VR に入ると落ちる問題と、開発用のコードがビルドに混ざって `xrift check` で弾かれる問題も直した
-- **成果物**: ワールド本体（[`src/`](src/)、[`public/`](public/)）、素材の加工スクリプト（[`scripts/assets/`](scripts/assets/)）、[PR #6](https://github.com/usaturn/xrift-world-southern-islet06/pull/6)
+- **成果物**: XRift ワールド「AI Slop 南の小島 Opus5.6」、ワールド本体（[`src/`](src/)、[`public/`](public/)）、素材の加工スクリプト（[`scripts/assets/`](scripts/assets/)）、[PR #6](https://github.com/usaturn/xrift-world-southern-islet06/pull/6)
 - **作業時間と内訳**: [44分24秒](#作業時間と内訳)
 - **コーディングエージェント名**: Claude Code
 - **AI モデル名**: Opus5.6
